@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .container {
+    background: url(./images/bg-desktop.svg) no-repeat center;
+    background-color: hsl(257, 40%, 49%);
+    padding: 0 5%;
+    height: 100vh;
+    width: 100%;
+    gap: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    }
+
+    .intro {
+        display: flex;
+        flex-direction: column;
+        width: 50%;
+    }
+
+    .logo {
+        width: 150px;
+        margin-bottom: 2rem;
+    }
+
+    .illustration {
+        display: block;
+        
+    }
+
+    .content {
+        color: hsl(0, 0%, 100%);
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+    }
+    .text {
+        width: 80%;
+        text-align: left;
+        line-height: 1.5;
+        gap: 1.5rem;
+    }
+    h2 {
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+    p {
+        font-weight: 400;
+        
+    }
+    .btn {
+        color: hsl(257, 40%, 49%);
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 30px;
+        border: 2px solid hsl(0, 0%, 100%);
+        padding: 10px 50px;
+        font-weight: 400;
+        margin: 20px;
+    }
+    .btn:hover {
+        color: hsl(0, 0%, 100%);
+        background-color: hsl(300, 69%, 71%);
+        border: 2px solid hsl(300, 69%, 71%);
+        cursor: pointer;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        background: url(./images/bg-mobile.svg) no-repeat center;
+        background-color: hsl(257, 40%, 49%);
+        padding: 0 5%;
+        height: 100vh;
+        width: 100%;
+        gap: 2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .intro {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .logo {
+        width: 150px;
+        margin-bottom: 2rem;
+    }
+
+    .illustration {
+        display: block;
+        
+    }
+
+    .content {
+        color: hsl(0, 0%, 100%);
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .text {
+        width: 80%;
+        text-align: center;
+        line-height: 1.5;
+    }
+    h2 {
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+    p {
+        font-weight: 400;
+        
+    }
+    .btn {
+        color: hsl(257, 40%, 49%);
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 30px;
+        border: 2px solid hsl(0, 0%, 100%);
+        padding: 10px 50px;
+        font-weight: 400;
+    }
+    .btn:hover {
+        color: hsl(0, 0%, 100%);
+        background-color: hsl(300, 69%, 71%);
+        border: 2px solid hsl(300, 69%, 71%);
+        cursor: pointer;
+    }
+}
